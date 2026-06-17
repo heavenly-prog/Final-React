@@ -85,7 +85,7 @@ function Browse() {
 
   return (
     <div className="browse-page">
-      {/* HERO BOX */}
+      {/* placeholder box */}
       <div className="browse-hero">
         <div
           style={{
@@ -96,7 +96,7 @@ function Browse() {
         >
           <h1 style={{ color: "white" }}>Browse Our Cars</h1>
 
-          {/* SEARCH BAR */}
+          {/* search bar */}
           <input
             type="text"
             placeholder="Search make or model (e.g. Honda, BMW...)"
@@ -120,14 +120,14 @@ function Browse() {
         </div>
       </div>
 
-      {/* FILTER BAR */}
+      {/* filter bar */}
       <div className="filter-bar">
         {/* LEFT */}
         <div className="filter-left">
           <h2>Search results: All Cars</h2>
         </div>
 
-        {/* CENTER */}
+        {/* center bar */}
         <div className="filter-center">
           <span>Price range: ${filters.maxPrice.toLocaleString()}</span>
 
@@ -145,7 +145,7 @@ function Browse() {
           />
         </div>
 
-        {/* RIGHT */}
+        {/* right bar */}
         <div className="filter-right">
           <span>Sort by:</span>
 
@@ -169,7 +169,7 @@ function Browse() {
         </div>
       </div>
 
-      {/* GRID */}
+      {/* grid for api */}
       <CarGrid cars={filteredCars} />
     </div>
   );

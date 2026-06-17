@@ -6,7 +6,7 @@ function Navbar() {
     <header className="navbar">
       <div className="content-wrapper navbar-content">
 
-        {/* LOGO (CLICKABLE → HOME) */}
+        {/* logo */}
         <Link to="/" className="logo">
           <img src={logo} alt="Blinker Logo" style={{ height: "30px" }} />
         </Link>

@@ -3,8 +3,8 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Browse from "./pages/Browse";
-import "./App.css"; // App-specific styles
-import "./index.css"; // Global styles
+import "./App.css"; 
+import "./index.css"; 
 
 function App() {
   return (

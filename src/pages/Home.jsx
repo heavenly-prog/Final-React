@@ -27,7 +27,7 @@ function Home() {
           <span className="purple-text">BLINKER</span>
         </p>
 
-        {/* SEARCH BAR */}
+        {/* search bar */}
         <div className="search-section">
           <input
             value={search}
@@ -40,7 +40,7 @@ function Home() {
           </button>
         </div>
 
-        {/* IMAGE */}
+        {/* img placeholder */}
         <div className="hero-image">
           <img src={cityIllustration} alt="City" />
         </div>
