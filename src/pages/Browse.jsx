@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { fetchCars } from "../api/carsApi";
 import CarGrid from "../components/CarGrid";
-import parkingLotBg from "../assets/parking-lot-bg.jpg";
 import { useSearchParams } from "react-router-dom";
 
 function Browse() {
