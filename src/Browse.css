@@ -1,0 +1,6 @@
+.browse-bg {
+  background-image: url("../assets/parking-lot-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
